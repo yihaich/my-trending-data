@@ -3,105 +3,105 @@
     "repo": "anthropics/formal-math",
     "url": "https://github.com/anthropics/formal-math",
     "desc": "",
-    "stars": "2,122",
-    "currentPeriodStars": "864 stars this week"
+    "stars": "2,154",
+    "currentPeriodStars": "949 stars this week"
   },
   {
     "repo": "VoltAgent/awesome-design-md",
     "url": "https://github.com/VoltAgent/awesome-design-md",
     "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "stars": "135,760",
-    "currentPeriodStars": "4,625 stars this week"
+    "stars": "136,037",
+    "currentPeriodStars": "5,939 stars this week"
   },
   {
     "repo": "p-e-w/heretic",
     "url": "https://github.com/p-e-w/heretic",
     "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "stars": "46,017",
-    "currentPeriodStars": "2,158 stars this week"
+    "stars": "46,107",
+    "currentPeriodStars": "2,057 stars this week"
   },
   {
     "repo": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
     "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "stars": "81,441",
-    "currentPeriodStars": "4,425 stars this week"
+    "stars": "81,560",
+    "currentPeriodStars": "4,233 stars this week"
   },
   {
     "repo": "zhouxiaoka/autoclip",
     "url": "https://github.com/zhouxiaoka/autoclip",
     "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "stars": "22,632",
-    "currentPeriodStars": "4,478 stars this week"
+    "stars": "22,769",
+    "currentPeriodStars": "4,162 stars this week"
   },
   {
     "repo": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": "160,122",
-    "currentPeriodStars": "14,537 stars this week"
+    "stars": "161,038",
+    "currentPeriodStars": "15,240 stars this week"
   },
   {
     "repo": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
-    "stars": "19,248",
-    "currentPeriodStars": "2,111 stars this week"
+    "stars": "19,582",
+    "currentPeriodStars": "3,232 stars this week"
   },
   {
     "repo": "elementalsouls/Claude-BugHunter",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "stars": "35,887",
-    "currentPeriodStars": "8,163 stars this week"
+    "stars": "35,991",
+    "currentPeriodStars": "7,983 stars this week"
   },
   {
     "repo": "kunkundi/crossdesk",
     "url": "https://github.com/kunkundi/crossdesk",
     "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-    "stars": "12,058",
-    "currentPeriodStars": "2,930 stars this week"
+    "stars": "12,142",
+    "currentPeriodStars": "2,822 stars this week"
   },
   {
     "repo": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
     "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "stars": "79,894",
-    "currentPeriodStars": "4,816 stars this week"
+    "stars": "80,013",
+    "currentPeriodStars": "4,658 stars this week"
   },
   {
     "repo": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "desc": "An agentic skills framework & software development methodology that works.",
-    "stars": "333,887",
-    "currentPeriodStars": "5,922 stars this week"
+    "stars": "334,042",
+    "currentPeriodStars": "5,642 stars this week"
   },
   {
     "repo": "yc-software/qm",
     "url": "https://github.com/yc-software/qm",
     "desc": "Multiplayer agent harness for teams",
-    "stars": "16,421",
-    "currentPeriodStars": "530 stars this week"
+    "stars": "16,448",
+    "currentPeriodStars": "405 stars this week"
   },
   {
     "repo": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "desc": "Cursor plugin specification and official plugins",
-    "stars": "22,108",
-    "currentPeriodStars": "1,728 stars this week"
+    "stars": "22,169",
+    "currentPeriodStars": "1,798 stars this week"
   },
   {
     "repo": "bitcoin/bitcoin",
     "url": "https://github.com/bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
-    "stars": "91,682",
-    "currentPeriodStars": "496 stars this week"
+    "stars": "91,815",
+    "currentPeriodStars": "724 stars this week"
   },
   {
     "repo": "google-labs-code/stitch-skills",
     "url": "https://github.com/google-labs-code/stitch-skills",
     "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "stars": "16,961",
-    "currentPeriodStars": "2,930 stars this week"
+    "stars": "17,020",
+    "currentPeriodStars": "2,853 stars this week"
   }
 ]

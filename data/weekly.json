@@ -3,105 +3,105 @@
     "repo": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "stars": "41,755",
-    "currentPeriodStars": "5,826 stars this week"
+    "stars": "41,830",
+    "currentPeriodStars": "6,499 stars this week"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "17,876",
-    "currentPeriodStars": "5,745 stars this week"
+    "stars": "18,150",
+    "currentPeriodStars": "7,756 stars this week"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "stars": "18,560",
-    "currentPeriodStars": "11,968 stars this week"
+    "stars": "18,719",
+    "currentPeriodStars": "12,710 stars this week"
   },
   {
     "repo": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "stars": "25,295",
-    "currentPeriodStars": "5,036 stars this week"
+    "stars": "25,359",
+    "currentPeriodStars": "5,035 stars this week"
   },
   {
     "repo": "MiniMax-AI/minimax-code",
     "url": "https://github.com/MiniMax-AI/minimax-code",
     "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "stars": "3,683",
-    "currentPeriodStars": "1,218 stars this week"
+    "stars": "3,701",
+    "currentPeriodStars": "1,071 stars this week"
   },
   {
     "repo": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "21,186",
-    "currentPeriodStars": "7,804 stars this week"
+    "stars": "21,306",
+    "currentPeriodStars": "6,972 stars this week"
   },
   {
     "repo": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "stars": "95,218",
-    "currentPeriodStars": "3,337 stars this week"
+    "stars": "95,254",
+    "currentPeriodStars": "3,507 stars this week"
   },
   {
     "repo": "PurpleDoubleD/locally-uncensored",
     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
     "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "stars": "9,622",
-    "currentPeriodStars": "3,996 stars this week"
+    "stars": "9,660",
+    "currentPeriodStars": "3,813 stars this week"
   },
   {
     "repo": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "7,709",
-    "currentPeriodStars": "2,937 stars this week"
+    "stars": "7,761",
+    "currentPeriodStars": "2,714 stars this week"
   },
   {
     "repo": "KKKKhazix/khazix-skills",
     "url": "https://github.com/KKKKhazix/khazix-skills",
     "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-    "stars": "23,962",
-    "currentPeriodStars": "1,038 stars this week"
+    "stars": "24,003",
+    "currentPeriodStars": "1,082 stars this week"
   },
   {
     "repo": "forcedotcom/sf-skills",
     "url": "https://github.com/forcedotcom/sf-skills",
     "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "stars": "1,720",
-    "currentPeriodStars": "446 stars this week"
+    "stars": "1,726",
+    "currentPeriodStars": "483 stars this week"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
-    "stars": "273,547",
-    "currentPeriodStars": "3,788 stars this week"
+    "stars": "273,602",
+    "currentPeriodStars": "4,237 stars this week"
   },
   {
     "repo": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": "188,748",
-    "currentPeriodStars": "19,879 stars this week"
+    "stars": "189,484",
+    "currentPeriodStars": "19,863 stars this week"
   },
   {
     "repo": "hindsightai/hindsight",
     "url": "https://github.com/hindsightai/hindsight",
     "desc": "Hindsight: Agent Memory That Learns",
-    "stars": "74,029",
-    "currentPeriodStars": "8,856 stars this week"
+    "stars": "74,100",
+    "currentPeriodStars": "7,890 stars this week"
   },
   {
     "repo": "RinDig/icm-architect",
     "url": "https://github.com/RinDig/icm-architect",
     "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "stars": "13,016",
-    "currentPeriodStars": "3,050 stars this week"
+    "stars": "13,060",
+    "currentPeriodStars": "2,534 stars this week"
   }
 ]

@@ -3,105 +3,105 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "19,640",
+    "stars": "19,810",
     "currentPeriodStars": "8,324 stars this week"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "stars": "19,696",
+    "stars": "19,818",
     "currentPeriodStars": "13,305 stars this week"
   },
   {
     "repo": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "stars": "42,350",
+    "stars": "42,427",
     "currentPeriodStars": "6,461 stars this week"
   },
   {
     "repo": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "desc": "OpenAI Plugins",
-    "stars": "11,784",
+    "stars": "11,884",
     "currentPeriodStars": "2,209 stars this week"
   },
   {
     "repo": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "stars": "25,737",
+    "stars": "25,786",
     "currentPeriodStars": "4,378 stars this week"
   },
   {
     "repo": "Ray-lea/Argus",
     "url": "https://github.com/Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": "25,377",
+    "stars": "25,842",
     "currentPeriodStars": "11,560 stars this week"
   },
   {
     "repo": "zed-industries/gpui",
     "url": "https://github.com/zed-industries/gpui",
     "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "stars": "7,653",
+    "stars": "7,718",
     "currentPeriodStars": "3,244 stars this week"
   },
   {
     "repo": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "73,061",
+    "stars": "73,271",
     "currentPeriodStars": "2,256 stars this week"
   },
   {
     "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
     "desc": "",
-    "stars": "2,324",
+    "stars": "2,330",
     "currentPeriodStars": "307 stars this week"
   },
   {
     "repo": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "22,048",
+    "stars": "22,171",
     "currentPeriodStars": "5,835 stars this week"
   },
   {
     "repo": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "stars": "95,523",
+    "stars": "95,559",
     "currentPeriodStars": "3,418 stars this week"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
-    "stars": "274,099",
+    "stars": "274,178",
     "currentPeriodStars": "4,257 stars this week"
   },
   {
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "3,296",
+    "stars": "3,656",
     "currentPeriodStars": "1,093 stars this week"
   },
   {
     "repo": "shiyu-coder/Kronos",
     "url": "https://github.com/shiyu-coder/Kronos",
     "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "stars": "50,082",
+    "stars": "50,120",
     "currentPeriodStars": "1,358 stars this week"
   },
   {
     "repo": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "8,177",
+    "stars": "8,237",
     "currentPeriodStars": "2,461 stars this week"
   }
 ]

@@ -3,105 +3,105 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "19,301",
+    "stars": "19,640",
     "currentPeriodStars": "8,324 stars this week"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "stars": "19,366",
+    "stars": "19,696",
     "currentPeriodStars": "13,305 stars this week"
   },
   {
     "repo": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "stars": "42,176",
+    "stars": "42,350",
     "currentPeriodStars": "6,461 stars this week"
+  },
+  {
+    "repo": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "desc": "OpenAI Plugins",
+    "stars": "11,784",
+    "currentPeriodStars": "2,209 stars this week"
   },
   {
     "repo": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "stars": "25,623",
+    "stars": "25,737",
     "currentPeriodStars": "4,378 stars this week"
+  },
+  {
+    "repo": "Ray-lea/Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "stars": "25,377",
+    "currentPeriodStars": "11,560 stars this week"
+  },
+  {
+    "repo": "zed-industries/gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "stars": "7,653",
+    "currentPeriodStars": "3,244 stars this week"
+  },
+  {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "stars": "73,061",
+    "currentPeriodStars": "2,256 stars this week"
+  },
+  {
+    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "desc": "",
+    "stars": "2,324",
+    "currentPeriodStars": "307 stars this week"
   },
   {
     "repo": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "21,823",
+    "stars": "22,048",
     "currentPeriodStars": "5,835 stars this week"
   },
   {
     "repo": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "stars": "95,446",
+    "stars": "95,523",
     "currentPeriodStars": "3,418 stars this week"
-  },
-  {
-    "repo": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "desc": "OpenAI Plugins",
-    "stars": "11,381",
-    "currentPeriodStars": "2,209 stars this week"
-  },
-  {
-    "repo": "MiniMax-AI/minimax-code",
-    "url": "https://github.com/MiniMax-AI/minimax-code",
-    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "stars": "3,776",
-    "currentPeriodStars": "940 stars this week"
-  },
-  {
-    "repo": "KKKKhazix/khazix-skills",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-    "stars": "24,138",
-    "currentPeriodStars": "952 stars this week"
-  },
-  {
-    "repo": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "72,661",
-    "currentPeriodStars": "2,256 stars this week"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
-    "stars": "273,974",
+    "stars": "274,099",
     "currentPeriodStars": "4,257 stars this week"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "stars": "3,296",
+    "currentPeriodStars": "1,093 stars this week"
+  },
+  {
+    "repo": "shiyu-coder/Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "stars": "50,082",
+    "currentPeriodStars": "1,358 stars this week"
   },
   {
     "repo": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "8,065",
+    "stars": "8,177",
     "currentPeriodStars": "2,461 stars this week"
-  },
-  {
-    "repo": "hindsightai/hindsight",
-    "url": "https://github.com/hindsightai/hindsight",
-    "desc": "Hindsight: Agent Memory That Learns",
-    "stars": "74,575",
-    "currentPeriodStars": "6,103 stars this week"
-  },
-  {
-    "repo": "forcedotcom/sf-skills",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "stars": "1,761",
-    "currentPeriodStars": "506 stars this week"
-  },
-  {
-    "repo": "DietrichGebert/ponytail",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": "215,502",
-    "currentPeriodStars": "7,133 stars this week"
   }
 ]

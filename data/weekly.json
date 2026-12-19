@@ -3,105 +3,105 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "20,244",
+    "stars": "20,394",
     "currentPeriodStars": "8,898 stars this week"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "stars": "20,178",
+    "stars": "20,347",
     "currentPeriodStars": "12,361 stars this week"
   },
   {
     "repo": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "desc": "OpenAI Plugins",
-    "stars": "12,192",
+    "stars": "12,228",
     "currentPeriodStars": "3,250 stars this week"
   },
   {
     "repo": "mksglu/context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "stars": "42,687",
+    "stars": "42,770",
     "currentPeriodStars": "6,346 stars this week"
   },
   {
     "repo": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "73,916",
+    "stars": "73,992",
     "currentPeriodStars": "3,360 stars this week"
   },
   {
     "repo": "Ray-lea/Argus",
     "url": "https://github.com/Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": "26,814",
+    "stars": "27,251",
     "currentPeriodStars": "11,510 stars this week"
   },
   {
     "repo": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "stars": "25,955",
+    "stars": "26,022",
     "currentPeriodStars": "3,197 stars this week"
   },
   {
     "repo": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "22,606",
+    "stars": "22,749",
     "currentPeriodStars": "4,978 stars this week"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
-    "stars": "274,395",
+    "stars": "274,476",
     "currentPeriodStars": "3,924 stars this week"
   },
   {
     "repo": "shiyu-coder/Kronos",
     "url": "https://github.com/shiyu-coder/Kronos",
     "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "stars": "50,210",
+    "stars": "50,256",
     "currentPeriodStars": "1,406 stars this week"
   },
   {
     "repo": "google-gemini/gemini-skills",
     "url": "https://github.com/google-gemini/gemini-skills",
     "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-    "stars": "6,774",
+    "stars": "6,927",
     "currentPeriodStars": "1,173 stars this week"
   },
   {
     "repo": "zed-industries/gpui",
     "url": "https://github.com/zed-industries/gpui",
     "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "stars": "7,876",
+    "stars": "7,935",
     "currentPeriodStars": "2,593 stars this week"
   },
   {
     "repo": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": "195,529",
+    "stars": "196,163",
     "currentPeriodStars": "19,242 stars this week"
   },
   {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": "216,284",
+    "stars": "216,433",
     "currentPeriodStars": "7,072 stars this week"
   },
   {
     "repo": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "8,434",
+    "stars": "8,528",
     "currentPeriodStars": "2,300 stars this week"
   }
 ]

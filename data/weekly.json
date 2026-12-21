@@ -3,91 +3,91 @@
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "21,494",
+    "stars": "21,871",
     "currentPeriodStars": "9,491 stars this week"
   },
   {
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "8,090",
+    "stars": "8,780",
     "currentPeriodStars": "4,287 stars this week"
   },
   {
     "repo": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "desc": "OpenAI Plugins",
-    "stars": "12,562",
+    "stars": "12,622",
     "currentPeriodStars": "3,746 stars this week"
   },
   {
     "repo": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "74,642",
+    "stars": "74,836",
     "currentPeriodStars": "4,495 stars this week"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "stars": "23,028",
+    "stars": "23,585",
     "currentPeriodStars": "10,070 stars this week"
   },
   {
     "repo": "Ray-lea/Argus",
     "url": "https://github.com/Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": "30,444",
+    "stars": "30,952",
     "currentPeriodStars": "11,319 stars this week"
   },
   {
     "repo": "google-gemini/gemini-skills",
     "url": "https://github.com/google-gemini/gemini-skills",
     "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-    "stars": "7,546",
+    "stars": "7,608",
     "currentPeriodStars": "2,090 stars this week"
   },
   {
     "repo": "deepseek-ai/3FS",
     "url": "https://github.com/deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "stars": "11,393",
+    "stars": "11,581",
     "currentPeriodStars": "419 stars this week"
   },
   {
     "repo": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": "354,346",
+    "stars": "354,632",
     "currentPeriodStars": "7,773 stars this week"
   },
   {
     "repo": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "23,646",
+    "stars": "23,863",
     "currentPeriodStars": "4,510 stars this week"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
-    "stars": "275,077",
+    "stars": "275,207",
     "currentPeriodStars": "3,706 stars this week"
   },
   {
     "repo": "horizon-rust/horizon",
     "url": "https://github.com/horizon-rust/horizon",
     "desc": "Minecraft 26.3 rewritten in Rust.",
-    "stars": "15,508",
+    "stars": "15,578",
     "currentPeriodStars": "3,324 stars this week"
   },
   {
     "repo": "fastrepl/anarlog",
     "url": "https://github.com/fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": "12,213",
+    "stars": "12,512",
     "currentPeriodStars": "1,326 stars this week"
   }
 ]

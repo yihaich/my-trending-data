@@ -3,105 +3,105 @@
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "10,365",
-    "currentPeriodStars": "6,203 stars this week"
+    "stars": "10,637",
+    "currentPeriodStars": "8,028 stars this week"
   },
   {
     "repo": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "desc": "OpenAI Plugins",
-    "stars": "12,783",
-    "currentPeriodStars": "3,891 stars this week"
+    "stars": "12,825",
+    "currentPeriodStars": "3,920 stars this week"
   },
   {
     "repo": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "75,169",
-    "currentPeriodStars": "4,857 stars this week"
+    "stars": "75,218",
+    "currentPeriodStars": "5,211 stars this week"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "22,589",
-    "currentPeriodStars": "8,514 stars this week"
+    "stars": "22,734",
+    "currentPeriodStars": "7,614 stars this week"
   },
   {
     "repo": "deepseek-ai/3FS",
     "url": "https://github.com/deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "stars": "12,097",
-    "currentPeriodStars": "830 stars this week"
+    "stars": "12,224",
+    "currentPeriodStars": "1,383 stars this week"
   },
   {
     "repo": "danieldaeschle/rusty-teams",
     "url": "https://github.com/danieldaeschle/rusty-teams",
     "desc": "A fast, native Microsoft Teams chat client.",
-    "stars": "3,763",
-    "currentPeriodStars": "2,750 stars this week"
+    "stars": "3,788",
+    "currentPeriodStars": "2,253 stars this week"
   },
   {
     "repo": "Ray-lea/Argus",
     "url": "https://github.com/Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": "32,806",
-    "currentPeriodStars": "11,237 stars this week"
+    "stars": "33,180",
+    "currentPeriodStars": "11,708 stars this week"
   },
   {
     "repo": "google-gemini/gemini-skills",
     "url": "https://github.com/google-gemini/gemini-skills",
     "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-    "stars": "7,751",
-    "currentPeriodStars": "2,247 stars this week"
+    "stars": "7,789",
+    "currentPeriodStars": "2,379 stars this week"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "stars": "24,350",
-    "currentPeriodStars": "9,060 stars this week"
+    "stars": "24,474",
+    "currentPeriodStars": "7,768 stars this week"
   },
   {
     "repo": "fastrepl/anarlog",
     "url": "https://github.com/fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": "13,217",
-    "currentPeriodStars": "2,079 stars this week"
+    "stars": "13,345",
+    "currentPeriodStars": "2,823 stars this week"
   },
   {
     "repo": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": "355,409",
-    "currentPeriodStars": "7,815 stars this week"
+    "stars": "355,574",
+    "currentPeriodStars": "7,707 stars this week"
   },
   {
     "repo": "commaai/openpilot",
     "url": "https://github.com/commaai/openpilot",
     "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "stars": "66,559",
-    "currentPeriodStars": "2,104 stars this week"
+    "stars": "66,582",
+    "currentPeriodStars": "2,160 stars this week"
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "stars": "54,282",
+    "currentPeriodStars": "2,515 stars this week"
   },
   {
     "repo": "horizon-rust/horizon",
     "url": "https://github.com/horizon-rust/horizon",
     "desc": "Minecraft 26.3 rewritten in Rust.",
-    "stars": "15,751",
-    "currentPeriodStars": "3,261 stars this week"
+    "stars": "15,804",
+    "currentPeriodStars": "2,217 stars this week"
   },
   {
     "repo": "0x4m4/hexstrike-ai",
     "url": "https://github.com/0x4m4/hexstrike-ai",
     "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-    "stars": "16,421",
-    "currentPeriodStars": "1,794 stars this week"
-  },
-  {
-    "repo": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": "42,365",
-    "currentPeriodStars": "1,452 stars this week"
+    "stars": "16,452",
+    "currentPeriodStars": "1,867 stars this week"
   }
 ]

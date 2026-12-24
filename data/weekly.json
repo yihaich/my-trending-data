@@ -3,98 +3,105 @@
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "11,763",
+    "stars": "12,069",
     "currentPeriodStars": "9,219 stars this week"
-  },
-  {
-    "repo": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "desc": "OpenAI Plugins",
-    "stars": "12,964",
-    "currentPeriodStars": "3,459 stars this week"
-  },
-  {
-    "repo": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "75,492",
-    "currentPeriodStars": "4,733 stars this week"
   },
   {
     "repo": "deepseek-ai/3FS",
     "url": "https://github.com/deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "stars": "12,587",
+    "stars": "12,646",
     "currentPeriodStars": "1,847 stars this week"
   },
   {
     "repo": "fastrepl/anarlog",
     "url": "https://github.com/fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": "13,843",
+    "stars": "13,927",
     "currentPeriodStars": "3,416 stars this week"
   },
   {
-    "repo": "google-gemini/gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-    "stars": "7,913",
-    "currentPeriodStars": "2,498 stars this week"
-  },
-  {
-    "repo": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "23,247",
-    "currentPeriodStars": "5,794 stars this week"
-  },
-  {
-    "repo": "Ray-lea/Argus",
-    "url": "https://github.com/Ray-lea/Argus",
-    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": "34,930",
-    "currentPeriodStars": "11,651 stars this week"
+    "repo": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "stars": "75,590",
+    "currentPeriodStars": "4,733 stars this week"
   },
   {
     "repo": "kalil0321/reverse-api-engineer",
     "url": "https://github.com/kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "stars": "8,831",
+    "stars": "9,343",
     "currentPeriodStars": "2,748 stars this week"
   },
   {
-    "repo": "commaai/openpilot",
-    "url": "https://github.com/commaai/openpilot",
-    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "stars": "66,676",
-    "currentPeriodStars": "1,937 stars this week"
+    "repo": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "stars": "7,988",
+    "currentPeriodStars": "2,498 stars this week"
+  },
+  {
+    "repo": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "desc": "OpenAI Plugins",
+    "stars": "13,021",
+    "currentPeriodStars": "3,459 stars this week"
+  },
+  {
+    "repo": "Ray-lea/Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "stars": "35,611",
+    "currentPeriodStars": "11,651 stars this week"
   },
   {
     "repo": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": "43,189",
+    "stars": "43,300",
     "currentPeriodStars": "2,785 stars this week"
   },
   {
     "repo": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
     "desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "stars": "54,738",
+    "stars": "54,829",
     "currentPeriodStars": "2,983 stars this week"
   },
   {
     "repo": "0x4m4/hexstrike-ai",
     "url": "https://github.com/0x4m4/hexstrike-ai",
     "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-    "stars": "16,584",
+    "stars": "16,643",
     "currentPeriodStars": "2,008 stars this week"
   },
   {
-    "repo": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": "356,355",
-    "currentPeriodStars": "7,195 stars this week"
+    "repo": "anomalyco/rune",
+    "url": "https://github.com/anomalyco/rune",
+    "desc": "Rune: Native UI framework",
+    "stars": "14,361",
+    "currentPeriodStars": "3,396 stars this week"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "stars": "66,712",
+    "currentPeriodStars": "1,937 stars this week"
+  },
+  {
+    "repo": "immich-app/immich",
+    "url": "https://github.com/immich-app/immich",
+    "desc": "High performance self-hosted photo and video management solution.",
+    "stars": "123,809",
+    "currentPeriodStars": "2,189 stars this week"
+  },
+  {
+    "repo": "NVIDIA/garak",
+    "url": "https://github.com/NVIDIA/garak",
+    "desc": "the LLM vulnerability scanner",
+    "stars": "12,952",
+    "currentPeriodStars": "2,364 stars this week"
   }
 ]

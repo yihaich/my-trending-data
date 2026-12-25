@@ -3,105 +3,105 @@
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "12,420",
+    "stars": "12,637",
     "currentPeriodStars": "9,476 stars this week"
   },
   {
     "repo": "deepseek-ai/3FS",
     "url": "https://github.com/deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "stars": "12,712",
+    "stars": "12,758",
     "currentPeriodStars": "2,094 stars this week"
+  },
+  {
+    "repo": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": "10,835",
+    "currentPeriodStars": "3,416 stars this week"
   },
   {
     "repo": "fastrepl/anarlog",
     "url": "https://github.com/fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": "14,246",
+    "stars": "14,390",
     "currentPeriodStars": "3,757 stars this week"
   },
   {
     "repo": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "stars": "75,720",
+    "stars": "75,806",
     "currentPeriodStars": "3,798 stars this week"
   },
   {
-    "repo": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "stars": "10,265",
-    "currentPeriodStars": "3,416 stars this week"
-  },
-  {
-    "repo": "google-gemini/gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-    "stars": "8,071",
-    "currentPeriodStars": "2,406 stars this week"
-  },
-  {
-    "repo": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "desc": "OpenAI Plugins",
-    "stars": "13,088",
-    "currentPeriodStars": "2,416 stars this week"
-  },
-  {
-    "repo": "Ray-lea/Argus",
-    "url": "https://github.com/Ray-lea/Argus",
-    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": "36,330",
-    "currentPeriodStars": "11,887 stars this week"
+    "repo": "NVIDIA/garak",
+    "url": "https://github.com/NVIDIA/garak",
+    "desc": "the LLM vulnerability scanner",
+    "stars": "13,144",
+    "currentPeriodStars": "2,487 stars this week"
   },
   {
     "repo": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": "43,491",
+    "stars": "43,638",
     "currentPeriodStars": "3,183 stars this week"
   },
   {
     "repo": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
     "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "stars": "54,938",
+    "stars": "55,004",
     "currentPeriodStars": "3,231 stars this week"
   },
   {
-    "repo": "0x4m4/hexstrike-ai",
-    "url": "https://github.com/0x4m4/hexstrike-ai",
-    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-    "stars": "16,738",
-    "currentPeriodStars": "2,115 stars this week"
-  },
-  {
-    "repo": "anomalyco/rune",
-    "url": "https://github.com/anomalyco/rune",
-    "desc": "Rune: Native UI framework",
-    "stars": "14,501",
-    "currentPeriodStars": "3,444 stars this week"
-  },
-  {
-    "repo": "commaai/openpilot",
-    "url": "https://github.com/commaai/openpilot",
-    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "stars": "66,767",
-    "currentPeriodStars": "1,845 stars this week"
+    "repo": "Ray-lea/Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "stars": "36,854",
+    "currentPeriodStars": "11,887 stars this week"
   },
   {
     "repo": "immich-app/immich",
     "url": "https://github.com/immich-app/immich",
     "desc": "High performance self-hosted photo and video management solution.",
-    "stars": "123,923",
+    "stars": "123,991",
     "currentPeriodStars": "2,210 stars this week"
   },
   {
-    "repo": "NVIDIA/garak",
-    "url": "https://github.com/NVIDIA/garak",
-    "desc": "the LLM vulnerability scanner",
-    "stars": "13,034",
-    "currentPeriodStars": "2,487 stars this week"
+    "repo": "anomalyco/rune",
+    "url": "https://github.com/anomalyco/rune",
+    "desc": "Rune: Native UI framework",
+    "stars": "14,585",
+    "currentPeriodStars": "3,444 stars this week"
+  },
+  {
+    "repo": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "stars": "8,132",
+    "currentPeriodStars": "2,406 stars this week"
+  },
+  {
+    "repo": "1jehuang/jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "stars": "24,040",
+    "currentPeriodStars": "1,402 stars this week"
+  },
+  {
+    "repo": "0x4m4/hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "stars": "16,798",
+    "currentPeriodStars": "2,115 stars this week"
+  },
+  {
+    "repo": "Jakubantalik/transitions.dev",
+    "url": "https://github.com/Jakubantalik/transitions.dev",
+    "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+    "stars": "7,979",
+    "currentPeriodStars": "1,036 stars this week"
   }
 ]

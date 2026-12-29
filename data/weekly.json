@@ -3,105 +3,105 @@
     "repo": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "stars": "22,282",
-    "currentPeriodStars": "4,365 stars this week"
+    "stars": "22,679",
+    "currentPeriodStars": "6,163 stars this week"
   },
   {
     "repo": "google/GNM",
     "url": "https://github.com/google/GNM",
     "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "stars": "10,940",
-    "currentPeriodStars": "6,797 stars this week"
+    "stars": "11,049",
+    "currentPeriodStars": "5,340 stars this week"
   },
   {
     "repo": "kalil0321/reverse-api-engineer",
     "url": "https://github.com/kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "stars": "14,452",
-    "currentPeriodStars": "7,331 stars this week"
+    "stars": "14,709",
+    "currentPeriodStars": "7,825 stars this week"
   },
   {
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "15,008",
-    "currentPeriodStars": "8,024 stars this week"
+    "stars": "15,212",
+    "currentPeriodStars": "6,968 stars this week"
   },
   {
     "repo": "deepseek-ai/3FS",
     "url": "https://github.com/deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "stars": "13,029",
-    "currentPeriodStars": "2,004 stars this week"
+    "stars": "13,050",
+    "currentPeriodStars": "1,672 stars this week"
   },
   {
     "repo": "openhackai/OpenHack",
     "url": "https://github.com/openhackai/OpenHack",
     "desc": "The #1 Open Source Pentest Harness",
-    "stars": "6,401",
-    "currentPeriodStars": "3,707 stars this week"
+    "stars": "6,484",
+    "currentPeriodStars": "2,828 stars this week"
   },
   {
     "repo": "fastrepl/anarlog",
     "url": "https://github.com/fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": "15,071",
-    "currentPeriodStars": "3,474 stars this week"
+    "stars": "15,166",
+    "currentPeriodStars": "2,923 stars this week"
   },
   {
     "repo": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": "44,513",
-    "currentPeriodStars": "3,217 stars this week"
+    "stars": "44,623",
+    "currentPeriodStars": "3,228 stars this week"
   },
   {
     "repo": "hacksider/Deep-Live-Cam",
     "url": "https://github.com/hacksider/Deep-Live-Cam",
     "desc": "real time face swap and one-click video deepfake with only a single image",
-    "stars": "102,850",
-    "currentPeriodStars": "2,940 stars this week"
+    "stars": "102,971",
+    "currentPeriodStars": "2,978 stars this week"
   },
   {
     "repo": "mlflow/mlflow",
     "url": "https://github.com/mlflow/mlflow",
     "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "stars": "30,717",
-    "currentPeriodStars": "1,320 stars this week"
+    "stars": "30,764",
+    "currentPeriodStars": "1,426 stars this week"
   },
   {
     "repo": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "stars": "10,230",
-    "currentPeriodStars": "1,780 stars this week"
+    "stars": "10,819",
+    "currentPeriodStars": "3,153 stars this week"
   },
   {
     "repo": "Jakubantalik/transitions.dev",
     "url": "https://github.com/Jakubantalik/transitions.dev",
     "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-    "stars": "8,491",
-    "currentPeriodStars": "1,326 stars this week"
+    "stars": "8,580",
+    "currentPeriodStars": "1,405 stars this week"
   },
   {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "stars": "174,454",
-    "currentPeriodStars": "7,935 stars this week"
+    "stars": "174,833",
+    "currentPeriodStars": "8,272 stars this week"
   },
   {
     "repo": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "stars": "55,666",
-    "currentPeriodStars": "2,930 stars this week"
+    "desc": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "stars": "55,752",
+    "currentPeriodStars": "2,473 stars this week"
   },
   {
     "repo": "NVIDIA/garak",
     "url": "https://github.com/NVIDIA/garak",
     "desc": "the LLM vulnerability scanner",
-    "stars": "13,588",
-    "currentPeriodStars": "2,921 stars this week"
+    "stars": "13,643",
+    "currentPeriodStars": "2,314 stars this week"
   }
 ]

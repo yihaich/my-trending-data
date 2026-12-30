@@ -3,105 +3,91 @@
     "repo": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "stars": "24,005",
+    "stars": "24,392",
     "currentPeriodStars": "7,285 stars this week"
-  },
-  {
-    "repo": "NVIDIA/NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "stars": "14,594",
-    "currentPeriodStars": "7,007 stars this week"
-  },
-  {
-    "repo": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "stars": "15,510",
-    "currentPeriodStars": "8,120 stars this week"
   },
   {
     "repo": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "stars": "13,467",
+    "stars": "14,353",
     "currentPeriodStars": "5,225 stars this week"
   },
   {
-    "repo": "hacksider/Deep-Live-Cam",
-    "url": "https://github.com/hacksider/Deep-Live-Cam",
-    "desc": "real time face swap and one-click video deepfake with only a single image",
-    "stars": "103,294",
-    "currentPeriodStars": "2,906 stars this week"
+    "repo": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": "15,786",
+    "currentPeriodStars": "8,120 stars this week"
   },
   {
-    "repo": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "stars": "15,889",
-    "currentPeriodStars": "5,743 stars this week"
-  },
-  {
-    "repo": "google/GNM",
-    "url": "https://github.com/google/GNM",
-    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "stars": "11,445",
-    "currentPeriodStars": "3,589 stars this week"
+    "repo": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "stars": "14,800",
+    "currentPeriodStars": "7,007 stars this week"
   },
   {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "stars": "175,935",
+    "stars": "176,298",
     "currentPeriodStars": "8,920 stars this week"
-  },
-  {
-    "repo": "mlflow/mlflow",
-    "url": "https://github.com/mlflow/mlflow",
-    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "stars": "30,878",
-    "currentPeriodStars": "1,505 stars this week"
-  },
-  {
-    "repo": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": "15,373",
-    "currentPeriodStars": "2,379 stars this week"
   },
   {
     "repo": "Panniantong/Agent-Reach",
     "url": "https://github.com/Panniantong/Agent-Reach",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": "130,531",
+    "stars": "131,019",
     "currentPeriodStars": "6,938 stars this week"
   },
   {
-    "repo": "Gamer92000/echo-dot-assist",
-    "url": "https://github.com/Gamer92000/echo-dot-assist",
-    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": "4,578",
-    "currentPeriodStars": "1,641 stars this week"
+    "repo": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "stars": "89,350",
+    "currentPeriodStars": "3,455 stars this week"
   },
   {
     "repo": "sergebulaev/linkedin-skills",
     "url": "https://github.com/sergebulaev/linkedin-skills",
     "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "stars": "9,447",
+    "stars": "9,521",
     "currentPeriodStars": "2,594 stars this week"
   },
   {
-    "repo": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": "44,896",
-    "currentPeriodStars": "2,686 stars this week"
+    "repo": "hacksider/Deep-Live-Cam",
+    "url": "https://github.com/hacksider/Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "stars": "103,454",
+    "currentPeriodStars": "2,906 stars this week"
+  },
+  {
+    "repo": "anhao/ai-pose-gallery-zh",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh",
+    "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "stars": "13,275",
+    "currentPeriodStars": "2,195 stars this week"
+  },
+  {
+    "repo": "Gamer92000/echo-dot-assist",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "stars": "4,616",
+    "currentPeriodStars": "1,641 stars this week"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "30,695",
+    "stars": "31,379",
     "currentPeriodStars": "7,201 stars this week"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "stars": "16,153",
+    "currentPeriodStars": "5,743 stars this week"
   }
 ]

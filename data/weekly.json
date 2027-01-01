@@ -2,99 +2,99 @@
   {
     "repo": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "stars": "16,445",
+    "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+    "stars": "16,673",
     "currentPeriodStars": "8,531 stars this week"
   },
   {
     "repo": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "stars": "25,160",
+    "stars": "25,267",
     "currentPeriodStars": "8,402 stars this week"
   },
   {
     "repo": "opendatalab/MinerU",
     "url": "https://github.com/opendatalab/MinerU",
     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "stars": "90,899",
+    "stars": "90,997",
     "currentPeriodStars": "4,706 stars this week"
   },
   {
     "repo": "kalil0321/reverse-api-engineer",
     "url": "https://github.com/kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "stars": "17,855",
+    "stars": "18,308",
     "currentPeriodStars": "7,424 stars this week"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "33,642",
+    "stars": "34,152",
     "currentPeriodStars": "9,499 stars this week"
   },
   {
     "repo": "Panniantong/Agent-Reach",
     "url": "https://github.com/Panniantong/Agent-Reach",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": "132,017",
+    "stars": "132,184",
     "currentPeriodStars": "8,475 stars this week"
   },
   {
     "repo": "anhao/ai-pose-gallery-zh",
     "url": "https://github.com/anhao/ai-pose-gallery-zh",
     "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-    "stars": "13,909",
+    "stars": "13,998",
     "currentPeriodStars": "2,643 stars this week"
   },
   {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "stars": "177,718",
+    "stars": "177,946",
     "currentPeriodStars": "8,164 stars this week"
   },
   {
     "repo": "shinyobjectz/raea",
     "url": "https://github.com/shinyobjectz/raea",
     "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-    "stars": "10,098",
+    "stars": "10,275",
     "currentPeriodStars": "2,488 stars this week"
   },
   {
     "repo": "sergebulaev/linkedin-skills",
     "url": "https://github.com/sergebulaev/linkedin-skills",
     "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "stars": "9,876",
+    "stars": "9,956",
     "currentPeriodStars": "2,947 stars this week"
   },
   {
     "repo": "OpenBMB/VoxCPM",
     "url": "https://github.com/OpenBMB/VoxCPM",
     "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-    "stars": "47,191",
+    "stars": "47,257",
     "currentPeriodStars": "2,554 stars this week"
   },
   {
     "repo": "bytedance/deer-flow",
     "url": "https://github.com/bytedance/deer-flow",
     "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-    "stars": "88,517",
+    "stars": "88,597",
     "currentPeriodStars": "1,368 stars this week"
   },
   {
     "repo": "Gamer92000/echo-dot-assist",
     "url": "https://github.com/Gamer92000/echo-dot-assist",
     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": "4,880",
+    "stars": "4,937",
     "currentPeriodStars": "1,532 stars this week"
   },
   {
     "repo": "NVIDIA/warp",
     "url": "https://github.com/NVIDIA/warp",
     "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-    "stars": "9,037",
+    "stars": "9,078",
     "currentPeriodStars": "1,529 stars this week"
   }
 ]

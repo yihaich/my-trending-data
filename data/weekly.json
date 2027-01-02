@@ -3,98 +3,91 @@
     "repo": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
-    "stars": "16,788",
+    "stars": "16,969",
     "currentPeriodStars": "9,273 stars this week"
   },
   {
     "repo": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "stars": "25,322",
+    "stars": "25,416",
     "currentPeriodStars": "7,767 stars this week"
   },
   {
     "repo": "opendatalab/MinerU",
     "url": "https://github.com/opendatalab/MinerU",
     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "stars": "91,054",
+    "stars": "91,154",
     "currentPeriodStars": "5,320 stars this week"
-  },
-  {
-    "repo": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "stars": "18,501",
-    "currentPeriodStars": "7,012 stars this week"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
-    "stars": "34,397",
+    "stars": "34,771",
     "currentPeriodStars": "9,949 stars this week"
+  },
+  {
+    "repo": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": "18,772",
+    "currentPeriodStars": "7,012 stars this week"
+  },
+  {
+    "repo": "shinyobjectz/raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "stars": "10,581",
+    "currentPeriodStars": "3,557 stars this week"
   },
   {
     "repo": "Panniantong/Agent-Reach",
     "url": "https://github.com/Panniantong/Agent-Reach",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": "132,278",
+    "stars": "132,464",
     "currentPeriodStars": "8,655 stars this week"
   },
   {
     "repo": "anhao/ai-pose-gallery-zh",
     "url": "https://github.com/anhao/ai-pose-gallery-zh",
     "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-    "stars": "14,042",
+    "stars": "14,125",
     "currentPeriodStars": "2,851 stars this week"
-  },
-  {
-    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "stars": "178,068",
-    "currentPeriodStars": "6,816 stars this week"
-  },
-  {
-    "repo": "shinyobjectz/raea",
-    "url": "https://github.com/shinyobjectz/raea",
-    "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-    "stars": "10,369",
-    "currentPeriodStars": "3,557 stars this week"
   },
   {
     "repo": "sergebulaev/linkedin-skills",
     "url": "https://github.com/sergebulaev/linkedin-skills",
     "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "stars": "9,984",
+    "stars": "10,048",
     "currentPeriodStars": "3,072 stars this week"
   },
   {
     "repo": "OpenBMB/VoxCPM",
     "url": "https://github.com/OpenBMB/VoxCPM",
     "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-    "stars": "47,302",
+    "stars": "47,362",
     "currentPeriodStars": "2,621 stars this week"
   },
   {
     "repo": "bytedance/deer-flow",
     "url": "https://github.com/bytedance/deer-flow",
     "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-    "stars": "88,652",
+    "stars": "88,723",
     "currentPeriodStars": "1,784 stars this week"
-  },
-  {
-    "repo": "Gamer92000/echo-dot-assist",
-    "url": "https://github.com/Gamer92000/echo-dot-assist",
-    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": "4,964",
-    "currentPeriodStars": "1,356 stars this week"
   },
   {
     "repo": "NVIDIA/warp",
     "url": "https://github.com/NVIDIA/warp",
     "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-    "stars": "9,102",
+    "stars": "9,131",
     "currentPeriodStars": "1,550 stars this week"
+  },
+  {
+    "repo": "soxoj/maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "stars": "44,123",
+    "currentPeriodStars": "1,849 stars this week"
   }
 ]
